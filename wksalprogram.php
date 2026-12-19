@@ -17,14 +17,14 @@ Just showing this wage button using PHP, 'tis but a simple salary webapp.
  * Wksalprogram.php
  * This is a simple php function to take two inputs and then display the result
  *
- * PHP Version 7
+ * PHP Version 8
  *
  * @category Utilities
  * @package  Heroku
- * @author   Caleb Priest <vinyl1225@gmail.com>
+ * @author   imyourpriest
  * @license  https://www.gnu.org/licenses/gpl-3.0.txt GNU/GPLv3
  * @version  GIT: $id
- * @link     https://simple-salary-program.herokuapp.com/wksalprogram.php
+ * @link     https://github.com/imyourpriest/simple-PHP-program
  */
 class Wksalprogram
 {
